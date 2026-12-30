@@ -1,0 +1,15 @@
+{
+  "name": "landing-kuu",
+  "version": "1.0.0",
+  "description": "Landing page del KUU Homelab en català",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
