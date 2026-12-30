@@ -12,3 +12,16 @@
   1. Assegura't que els canvis estan guardats i pujats a Git (`git add`, `git commit`, `git push`).
   2. Utilitza les ordres de `dokploy` (ex: `dokploy project all`, `dokploy application deploy`, etc.) per gestionar el desplegament.
   3. Verifica sempre els logs o l'estat del contenidor després de desplegar.
+
+## Identificadors i Notes Tècniques de Dokploy
+- **Project ID (`kuu-homelab`):** `gKEZd6mS_XZoft26VPBaY`
+- **Environment ID (`production`):** `ZbLM1wd8Lhwyq0FiltKdE`
+- **Application ID (`kuu-homelab`):** `5aoX4T4iYdk20bwpdMxW1`
+- **Domini local:** `http://sslip.io`
+
+### Nota sobre el CLI i la API de Dokploy (v0.32.1)
+- Per a desplegaments estàndard d'aquesta app ja creada, fes servir: `dokploy application deploy --applicationId 5aoX4T4iYdk20bwpdMxW1`
+- Si cal fer crides directes als endpoints tRPC o hi ha desajustos de versió amb el CLI instal·lat:
+  - El paràmetre `watchPaths` s'ha d'enviar sempre com un array (ex. `[]`).
+  - Les consultes `GET` requereixen l'input embolicat dins d'un objecte `json` (ex. `?input={"json":{...}}`).
+
