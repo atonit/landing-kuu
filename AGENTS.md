@@ -17,7 +17,8 @@
 - **Project ID (`kuu-homelab`):** `gKEZd6mS_XZoft26VPBaY`
 - **Environment ID (`production`):** `ZbLM1wd8Lhwyq0FiltKdE`
 - **Application ID (`kuu-homelab`):** `5aoX4T4iYdk20bwpdMxW1`
-- **Domini local:** `http://sslip.io`
+- **Domini de producció (Cloudflare Tunnel):** `https://kuu.sonamagat.eu`
+- **Domini local alternatiu:** `http://sslip.io`
 
 ### Nota sobre el CLI i la API de Dokploy (v0.32.1)
 - Per a desplegaments estàndard d'aquesta app ja creada, fes servir: `dokploy application deploy --applicationId 5aoX4T4iYdk20bwpdMxW1`
