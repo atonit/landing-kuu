@@ -26,3 +26,10 @@
   - El paràmetre `watchPaths` s'ha d'enviar sempre com un array (ex. `[]`).
   - Les consultes `GET` requereixen l'input embolicat dins d'un objecte `json` (ex. `?input={"json":{...}}`).
 
+### Regles de Dominis i Xarxa (Cloudflare Wildcard)
+- El servidor té configurat un túnel de Cloudflare amb wildcard `*.sonamagat.eu` apuntant a `http://dokploy-traefik:80`.
+- Per a qualsevol nova aplicació o servei desplegat a Dokploy:
+  1. Assigna-li automàticament un subdomini sota `*.sonamagat.eu` (ex. `nom-app.sonamagat.eu`).
+  2. Configura el domini a Dokploy amb `https: false` i el port intern del contenidor (ex. `3000`), ja que el certificat SSL el gestiona Cloudflare externament.
+  3. Verifica l'accés públic fent una petició HTTP a `https://<subdomini>.sonamagat.eu`.
+  
